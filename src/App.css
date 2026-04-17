@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+  text-align: center;
+}
+
+.bordered-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #ff4b5c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff2e3c;
+}
+
+.even-columns {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.even-columns th, .even-columns td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.expired-blood {
+  background-color: #fe0317;
+}
+
+.expiring-soon {
+  background-color: #cc6e26;
+}
+
+.logout-btn {
+  margin-top: 15px;
+  background-color: #6c757d;
+}
+
+.muted {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.link {
+  color: #007bff;
+  cursor: pointer;
+}
